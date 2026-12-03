@@ -1,27 +1,27 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png",Rai 1
+#EXTINF:-1 tvg-id="Rai1" tvg-name="Rai 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png",Rai 1
 http://team-tv.co:81/rai1/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png",Rai 2
+#EXTINF:-1 tvg-id="Rai2" tvg-name="Rai 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png",Rai 2
 http://team-tv.co:81/rai2/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3
+#EXTINF:-1 tvg-id="Rai3" tvg-name="Rai 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3
 http://team-tv.co:81/rai3/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/sEY21rg.png",Rai 4
+#EXTINF:-1 tvg-id="Rai4" tvg-name="Rai 4" tvg-logo="https://i.imgur.com/sEY21rg.png",Rai 4
 http://team-tv.co:81/rai4/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png",Rai 5
+#EXTINF:-1 tvg-id="Rai5" tvg-name="Rai 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png",Rai 5
 http://team-tv.co:81/rai5/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0FjxXU9.png",Rai Movie
 http://team-tv.co:81/raimovie/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/40g5Urz.png",Rai Premium
+#EXTINF:-1 tvg-id="RaiPremium" tvg-name="Rai Premium" tvg-logo="https://i.imgur.com/40g5Urz.png",Rai Premium
 http://95.141.36.9:8080/stream/170/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9gCxiDy.png",Rai Yoyo
 http://95.141.36.9:8080/stream/156/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/n2u57y3.png",Rai News 24
+#EXTINF:-1 tvg-id="RaiNews24" tvg-name="Rai News 24" tvg-logo="https://i.imgur.com/n2u57y3.png",Rai News 24
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png",Rai Storia
+#EXTINF:-1 tvg-id="RaiStoria" tvg-name="Rai Storia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png",Rai Storia
 http://team-tv.co:81/raistoria/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/98/Italiana_%282026%29.svg/revision/latest?cb=20260824144626",Italiana (Rai Scuola)
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (North America)
+#EXTINF:-1 tvg-id="RaiItaliaNorthAmerica" tvg-name="Rai Italia (North America)" tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (North America)
 https://d3k8wzt41aflvx.cloudfront.net/RAIUSA/Live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (South America)
 https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
@@ -31,3 +31,5 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tDuKkh3.png",Rai World Premium
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",Paramount Network
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
